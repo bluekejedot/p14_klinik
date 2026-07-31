@@ -40,7 +40,7 @@ flutter run
 
 ## Screenshot
 
-![Home](screenshots/home.png)
+<img src="screenshots/home.png" width="300">
 
 ## 👨‍💻 Developer
 bluekejedot
