@@ -38,5 +38,9 @@ flutter pub get
 flutter run
 ```
 
+## Screenshot
+
+![Home](screenshots/home.png)
+
 ## 👨‍💻 Developer
 bluekejedot
