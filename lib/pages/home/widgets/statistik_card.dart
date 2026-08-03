@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:p14_klinik/theme/app_colors.dart';
 import 'package:p14_klinik/pages/daftar/daftar_page.dart';
+import 'package:p14_klinik/utils/tanggal_helper.dart';
 
 class StatistikCard extends StatelessWidget {
   final int totalSlot;
@@ -52,7 +53,7 @@ class StatistikCard extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    'Senin, 27 Juli 2026',
+                    TanggalHelper.hariIni(),
                     style: TextStyle(
                       fontSize: 18.0,
                       color: AppColors.black,
