@@ -2,12 +2,23 @@ import 'package:flutter/material.dart';
 import 'package:p14_klinik/theme/app_colors.dart';
 import 'package:p14_klinik/pages/home/widgets/header_card.dart';
 import 'package:p14_klinik/pages/home/widgets/statistik_card.dart';
+import 'package:p14_klinik/data/dummy_slot.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final int totalSlot = dummySlot.fold(
+      0,
+      (total, item) => total + item.kapasitas,
+    );
+    final int terdaftar = dummySlot.fold(
+      0,
+      (total, item) => total + item.terisi,
+    );
+    final int tersedia = dummySlot.fold(0, (total, item) => total + item.sisa);
+
     return Scaffold(
       backgroundColor: AppColors.background,
       body: SafeArea(
@@ -16,7 +27,11 @@ class HomePage extends StatelessWidget {
             children: [
               HeaderCard(),
               SizedBox(height: 5.0),
-              StatistikCard(totalSlot: 16, terdaftar: 12, tersedia: 4),
+              StatistikCard(
+                totalSlot: totalSlot,
+                terdaftar: terdaftar,
+                tersedia: tersedia,
+              ),
               Placeholder(),
               SizedBox(height: 20),
               Placeholder(),
